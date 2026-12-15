@@ -6,4 +6,5 @@ SOC analyst in Honolulu with five years in MSSP security operations: incident re
 - **Practice:** TryHackMe top 1% · 61 PortSwigger Web Security Academy labs
 - **Certification:** CompTIA CySA+
 - **Education:** BAS InfoSec 2021
+
 [LinkedIn](https://www.linkedin.com/in/its-andrew-y)
